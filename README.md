@@ -75,6 +75,6 @@
 
 ## ⚡ Fun Zone
 📖 *"First, solve the problem. Then, write the code."*  
-![Meme](https://rm.up.railway.app/)  
+![Meme](https://readme-jokes.vercel.app/api)  
 
 ---
