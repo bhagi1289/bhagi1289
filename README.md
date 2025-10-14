@@ -7,7 +7,7 @@
 
 ## ⚡ About Me
 - 🔭 Currently working at **Zoetis**
-- 🌍 Ex-Dubai | Tech Lead at Styli (Landmark Group) & Kore.ai (Conversational AI)  
+- 🌍 Ex-Dubai | Solutions Engineer at Styli (Landmark Group) & Tech Lead Kore.ai (Conversational AI)  
 - 🛠️ 9+ years in Full-Stack Development (React • Node.js • Python • Django)  
 - ☁️ Cloud lover → Azure, AWS, Kubernetes, Docker, CI/CD pipelines  
 - 📚 Learning: **Generative AI, ML, Deep Learning**  
