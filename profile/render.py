@@ -617,6 +617,9 @@ def scrape_achievements(login):
 
 
 def load_avatar(login):
+    local = HERE / "avatar.png"   # your own picture wins over the GitHub one
+    if local.exists():
+        return Image.open(local).convert("RGB"), False
     raw = fetch(f"https://avatars.githubusercontent.com/{login}?s=460")
     if raw:
         try:
